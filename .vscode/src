@@ -1,0 +1,8 @@
+src/
+ ├── App.js
+ ├── index.js
+ ├── components/
+ │    ├── Home.js
+ │    ├── Courses.js
+ │    └── Contact.js
+ └── Navbar.js
